@@ -26,8 +26,8 @@ Try it out today!
   | Document Image Extraction        | Document Image Extraction     | <b>Document Image Extraction </b> |
   | Portrait Image Extraction        | Portrait Image Extraction        | <b>Portrait Image Extraction</b> |
   |         | UV/IR Checks for Document Liveness Detection        | <b>UV/IR Checks for Document Liveness Detection</b> |
-  |         |         | <b>Hologram Detection for ID Liveness Detection</b> |
   |         |         | <b>NFC Recognition</b> |
+  |         |         |
 
 ## Download Basic IDSDK from [Here](https://drive.google.com/drive/folders/1TEhNg2QIfLHg-svYq2eFd04nY4cnE2_O?usp=drive_link)
 ## Download Standard SDK from [Here](https://drive.google.com/drive/folders/1ySlFkDFJgdjvIpZ3Pm8EEvYE15gYAM2Y?usp=drive_link)
